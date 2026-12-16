@@ -35,7 +35,7 @@ free -h
 ```
 Connect via SSH
 ```
-ssh bubuntu@192.168.0.58
+ssh labuser@192.168.0.164
 ```
 
 ## Observations
