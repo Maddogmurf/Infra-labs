@@ -9,7 +9,7 @@ Installed Ubuntu Server 24.04 on a VirtualBox VM and connected to it via SSH fro
 -  Disk 20 GB
 -  OS: Ubuntu Server 24.04
 -  Network Bridged Adapter
--  Username bubuntu
+-  Username ubuntu-lab
 -  host name "labuser"
 
   ## Server IP Address
