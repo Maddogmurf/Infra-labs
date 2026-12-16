@@ -14,7 +14,7 @@ Installed Ubuntu Server 24.04 on a VirtualBox VM and connected to it via SSH fro
 
   ## Server IP Address
 
-  - IP 192.168.0.58
+  - IP 192.168.0.164
 
 ## Commands I ran
 
